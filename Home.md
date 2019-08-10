@@ -6,7 +6,7 @@ This is a client-server application. Server stores common data for all browser p
 
 ### Table of contents:
 - [file structure](https://github.com/echo-team/CONSOLE/wiki/File-structure)
-- [page types](https://github.com/echo-team/CONSOLE/wiki/Page-types)
+- [tab types](https://github.com/echo-team/CONSOLE/wiki/Tab-types)
 - [where tabs info is keeping](https://github.com/echo-team/CONSOLE/wiki/Where-tabs-info-is-keeping)
 - [initialization on a new page](https://github.com/echo-team/CONSOLE/wiki/Initialization-on-a-new-page)
 - [toggling console](https://github.com/echo-team/CONSOLE/wiki/Toggling-console)
