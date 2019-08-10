@@ -7,5 +7,6 @@ This is a client-server application. Server stores common data for all browser p
 ### Table of contents:
 - file structure
 - page types
+- where tabs info keeps
 - initialization on a new page
 - toggling console
